@@ -5,6 +5,21 @@
   "versionsOk": true,
   "events": [
     {
+      "id": "lm:2026-12-08T10:42:59Z",
+      "at": "2026-12-08T10:42:59Z",
+      "source": "polling"
+    },
+    {
+      "id": "2430575740065839270",
+      "at": "2026-12-08T10:41:27Z",
+      "source": "versions"
+    },
+    {
+      "id": "2430574413986307797",
+      "at": "2026-12-08T10:35:39Z",
+      "source": "versions"
+    },
+    {
       "id": "lm:2026-12-07T13:46:49Z",
       "at": "2026-12-07T13:46:49Z",
       "source": "polling"
@@ -305,9 +320,9 @@
       "source": "versions"
     }
   ],
-  "lastModified": "2026-12-07T13:46:49Z",
+  "lastModified": "2026-12-08T10:42:59Z",
   "lastCheck": {
-    "at": "2026-12-07T18:54:50.781Z",
+    "at": "2026-12-08T17:57:47.313Z",
     "ok": true,
     "error": null
   }
