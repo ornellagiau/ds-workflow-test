@@ -5,6 +5,11 @@
   "versionsOk": true,
   "events": [
     {
+      "id": "2435458946612412179",
+      "at": "2026-12-21T14:32:28Z",
+      "source": "versions"
+    },
+    {
       "id": "lm:2026-12-11T13:38:13Z",
       "at": "2026-12-11T13:38:13Z",
       "source": "polling"
@@ -340,9 +345,9 @@
       "source": "versions"
     }
   ],
-  "lastModified": "2026-12-11T13:38:13Z",
+  "lastModified": "2026-12-11T13:38:14Z",
   "lastCheck": {
-    "at": "2026-12-20T11:52:39.348Z",
+    "at": "2026-12-21T14:44:40.142Z",
     "ok": true,
     "error": null
   }
